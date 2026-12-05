@@ -1,0 +1,13 @@
+[project]
+name = "cleartext"
+version = "0.1.0"
+description = "Mask emails, Indian mobile numbers, PANs, Aadhaar numbers, and card numbers in plain text."
+requires-python = ">=3.10"
+readme = "README.md"
+authors = [{ name = "Browny Boonson N" }]
+
+[project.scripts]
+cleartext = "cleartext.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
